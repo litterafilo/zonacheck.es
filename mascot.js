@@ -213,12 +213,12 @@
         }
       },
       {
-        id: "pillars-seguridad",
+        id: "teaser-seguridad",
         isWaveBoth: true,
-        elSel: ".pillars-grid .pillar-item:first-child",
+        elSel: ".teaser-stats .stat-tile.is-seguridad",
         computePos: function (rect, sz) {
           return {
-            x: rect.right + window.scrollX - 46 - sz.w * 0.5,
+            x: rect.right + window.scrollX - 42 - sz.w * 0.5,
             y: rect.top + window.scrollY - sz.h * 0.74
           };
         }
@@ -542,9 +542,9 @@
       }
 
       // Smooth velocity-capped cartoon scurry/hop so it never teleports past the screen
-      var maxSpeed = fastScroll ? 820 : 480;
+      var maxSpeed = fastScroll ? 940 : 560;
       var slowDownFactor = Math.min(1, dist / 140);
-      var speed = Math.max(115, maxSpeed * (0.35 + 0.65 * slowDownFactor));
+      var speed = Math.max(150, maxSpeed * (0.35 + 0.65 * slowDownFactor));
       var stepDist = Math.min(dist, speed * dt);
 
       posX += (dx / dist) * stepDist;
